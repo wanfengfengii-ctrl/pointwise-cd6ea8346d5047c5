@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "kind": "cli",
+  "setup": [],
+  "verify": ["python3", "-B", "tools/verify_seed602.py"],
+  "demo": ["python3", "-B", "tools/demo_seed602.py"]
+}

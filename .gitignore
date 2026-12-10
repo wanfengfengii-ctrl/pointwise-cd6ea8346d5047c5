@@ -15,3 +15,6 @@ credentials.json
 *token*.json
 *.pem
 *.key
+
+# 预建原卷/分片/成品 (生成物)
+data/
